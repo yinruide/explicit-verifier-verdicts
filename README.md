@@ -1,6 +1,6 @@
 # When Do Explicit Verifier Verdicts Help LLM Agents? Evidence Quality and Repair in Self-Correction
 
-Ruide Yin, Nanyi Zhao (New York University), Chen Wang (IBM Research)
+Ruide Yin (New York University), Nanyi Zhao (New York University), Chen Wang (IBM Research)
 
 [Paper (PDF)](https://yinruide.github.io/explicit-verifier-verdicts/paper/explicit_verifier_verdicts.pdf) · [Data (release v1.0)](https://github.com/yinruide/explicit-verifier-verdicts/releases/tag/v1.0)
 
